@@ -1,5 +1,5 @@
 <<<<<<< HEAD
-# Nasent: Agentic Cold-Chain Intelligence for FEFO Redistribution
+# Nasent: Agentic Self-Life Intelligence for FEFO Redistribution
 
 > **Prevent expiry. Protect availability.**
 
@@ -138,5 +138,3 @@ Nasent executes an 8-stage agentic workflow (**OBSERVE → DETECT → INVESTIGAT
 - **Simulated Integration**: SAP OData and Amazon Bedrock integration boundaries are modeled through strict OpenAPI-compliant contracts.
 - **Static Excursion Thresholds**: Assumes refrigerated reefer trucks maintain nominal 2°C–4°C temperature range during transit.
 =======
-# nasent-mvp
->>>>>>> 6ff5f178d11eacf67bda1c33ab340af6fe76152c
