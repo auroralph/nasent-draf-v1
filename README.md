@@ -1,5 +1,5 @@
 <<<<<<< HEAD
-# Nasent: Agentic Self-Life Intelligence for FEFO Redistribution
+# Nasent: Agentic Shelf-Life Intelligence for FEFO Redistribution
 
 > **Prevent expiry. Protect availability.**
 
